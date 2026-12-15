@@ -1,7 +1,7 @@
 {
-    "versionCode":  7,
-    "versionName":  "0.4.7-test",
-    "changelog":  "Second rehearsal build.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/app-v7.apk",
-    "sha256":  "3b1f7ddf4b2649ef4c283c7c28655135cf08c5b175a8240ef8660b884b2e9851"
+    "versionCode":  9,
+    "versionName":  "0.4.9-test",
+    "changelog":  "Update card rehearsal.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/app-v9.apk",
+    "sha256":  "15069e17da1d99387ec29351679e924aa54604fb55b9fe806ccf4bbebb8e9bc5"
 }
