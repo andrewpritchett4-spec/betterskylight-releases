@@ -1,7 +1,7 @@
 {
-    "versionCode":  6,
-    "versionName":  "0.4.1",
-    "changelog":  "Update test: no visible changes.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.4.1.apk",
-    "sha256":  "02a0420082e3b8ad85c1d4cb098ecb93b2be49a06bb410fd2eb0073be4bcf3a2"
+    "versionCode":  7,
+    "versionName":  "0.4.2",
+    "changelog":  "Cleanup: removed old Todoist code.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.4.2.apk",
+    "sha256":  "2e15408795f4aa0efa3a3545ffe004663b93d4fbc97f275812ef1f6b48fb01a8"
 }
