@@ -1,7 +1,7 @@
 {
-    "versionCode":  7,
-    "versionName":  "0.4.2",
-    "changelog":  "Cleanup: removed old Todoist code.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.4.2.apk",
-    "sha256":  "2e15408795f4aa0efa3a3545ffe004663b93d4fbc97f275812ef1f6b48fb01a8"
+    "versionCode":  8,
+    "versionName":  "0.5.0",
+    "changelog":  "Month calendar, tappable events, Keep reconnect.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.0.apk",
+    "sha256":  "8fe5f1b95762819001324685abde9ba63c0cc8d0cb2951c7449f2674cd28b00b"
 }
