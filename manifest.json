@@ -1,7 +1,7 @@
 {
-    "versionCode":  8,
-    "versionName":  "0.5.0",
-    "changelog":  "Month calendar, tappable events, Keep reconnect.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.0.apk",
-    "sha256":  "8fe5f1b95762819001324685abde9ba63c0cc8d0cb2951c7449f2674cd28b00b"
+    "versionCode":  9,
+    "versionName":  "0.5.1",
+    "changelog":  "Sidebar icons and new tab order.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.1.apk",
+    "sha256":  "3b45c6491a3be295f2ab1b37c4f98cbd308815956d04cf6189c9c31c121874fb"
 }
