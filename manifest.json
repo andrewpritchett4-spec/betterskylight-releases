@@ -1,7 +1,7 @@
 {
-    "versionCode":  9,
-    "versionName":  "0.4.9-test",
-    "changelog":  "Update card rehearsal.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/app-v9.apk",
-    "sha256":  "15069e17da1d99387ec29351679e924aa54604fb55b9fe806ccf4bbebb8e9bc5"
+    "versionCode":  6,
+    "versionName":  "0.4.1",
+    "changelog":  "Update test: no visible changes.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.4.1.apk",
+    "sha256":  "02a0420082e3b8ad85c1d4cb098ecb93b2be49a06bb410fd2eb0073be4bcf3a2"
 }
