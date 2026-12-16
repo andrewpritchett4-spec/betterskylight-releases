@@ -1,7 +1,7 @@
 {
-    "versionCode":  10,
-    "versionName":  "0.5.2",
-    "changelog":  "Photo frame fits whole photo; large photo import.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.2.apk",
-    "sha256":  "e51f29bedf17c899c2de03c1183b1b89d4e27c7d64b629899b41c3a2fb3fde08"
+    "versionCode":  11,
+    "versionName":  "0.5.3",
+    "changelog":  "Photos fit the screen (smart panning for tall photos), automatic Google Drive photo sync, Keep lists refresh faster and keep their connection, weather fixes.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.3.apk",
+    "sha256":  "54c3686feeeeb813fa3bdbc100563be96b19ba9836639c1eb6f4bf8f0e34e179"
 }
