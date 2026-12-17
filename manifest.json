@@ -1,7 +1,7 @@
 {
-    "versionCode":  13,
-    "versionName":  "0.5.5",
-    "changelog":  "Fixed the morning wake: the screen now turns on at 7 AM and stays on. The wake is on by default, re-arms itself after updates and reboots, and Settings has a one-minute wake test. Keep lists restart more gently.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.5.apk",
-    "sha256":  "5afce35df4a64c354adfdfdf1ab9647547ea9e7c7251c956de3a4e0adc8d0ef1"
+    "versionCode":  14,
+    "versionName":  "0.5.6",
+    "changelog":  "Tapping the weather card opens the Weather tab. After an update or restart by day, the screen and Family Hub come back on their own.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.6.apk",
+    "sha256":  "d60ca206680116cb0c45c5cfc45f86408ee654f02874898dfe425dd162a0f85e"
 }
