@@ -1,7 +1,7 @@
 {
-    "versionCode":  14,
-    "versionName":  "0.5.6",
-    "changelog":  "Tapping the weather card opens the Weather tab. After an update or restart by day, the screen and Family Hub come back on their own.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.6.apk",
-    "sha256":  "d60ca206680116cb0c45c5cfc45f86408ee654f02874898dfe425dd162a0f85e"
+    "versionCode":  15,
+    "versionName":  "0.5.7",
+    "changelog":  "Google Drive photos: picks up every picture in the folder and sub-folders, converts iPhone HEIC photos, and shows what Drive found. Keep list cache and wake fixes.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.7.apk",
+    "sha256":  "456ea3bb27949556e6054e99f93ed812feae7c0467b92790bbaaf0225fee93af"
 }
