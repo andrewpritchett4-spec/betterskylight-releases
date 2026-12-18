@@ -1,7 +1,7 @@
 {
-    "versionCode":  17,
-    "versionName":  "0.5.9",
-    "changelog":  "Photo frame now starts after idle from any screen, not only Home.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.9.apk",
-    "sha256":  "ef63c5707d6dc1c59241fda4ad935935d8d2e13695bbbce82b4b68be3de7c1ff"
+    "versionCode":  18,
+    "versionName":  "0.5.10",
+    "changelog":  "Recipes screen wording now mentions pasting a recipe link.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.10.apk",
+    "sha256":  "2dfef281d3634fb996b2e6c70685a60b86a48888c1a52cbb35bc8706e4bc4169"
 }
