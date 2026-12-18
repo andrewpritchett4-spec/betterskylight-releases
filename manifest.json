@@ -1,7 +1,7 @@
 {
-    "versionCode":  20,
-    "versionName":  "0.6.1",
-    "changelog":  "The Say Hey Google button now opens Google\u0027s assistant (it did nothing before).",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.1.apk",
-    "sha256":  "aade29eb37a26f15f9e3d3435d47039ee69b8468441a3f24e775c872d427774d"
+    "versionCode":  21,
+    "versionName":  "0.6.2",
+    "changelog":  "Reliability fixes: timer stop card clears itself and reconnects after updates, Drive sync never empties the photo frame on an empty listing, photo frame waits for dialogs and the keyboard.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.2.apk",
+    "sha256":  "319cf3497432b628f34f9e7b8851899254048ace72cdd8aeaf646828b09af270"
 }
