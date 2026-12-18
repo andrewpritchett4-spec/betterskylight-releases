@@ -1,7 +1,7 @@
 {
-    "versionCode":  19,
-    "versionName":  "0.6.0",
-    "changelog":  "Removed the Recipes tab and card (Groceries fills the column). New full-screen \u0027Tap anywhere to stop\u0027 card when a timer or alarm rings.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.0.apk",
-    "sha256":  "0db84f639b17b6218f5263728e10ba709b4faf62fd1949d46f6e72e904e3b36d"
+    "versionCode":  20,
+    "versionName":  "0.6.1",
+    "changelog":  "The Say Hey Google button now opens Google\u0027s assistant (it did nothing before).",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.1.apk",
+    "sha256":  "aade29eb37a26f15f9e3d3435d47039ee69b8468441a3f24e775c872d427774d"
 }
