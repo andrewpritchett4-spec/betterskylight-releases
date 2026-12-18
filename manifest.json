@@ -1,7 +1,7 @@
 {
-    "versionCode":  18,
-    "versionName":  "0.5.10",
-    "changelog":  "Recipes screen wording now mentions pasting a recipe link.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.10.apk",
-    "sha256":  "2dfef281d3634fb996b2e6c70685a60b86a48888c1a52cbb35bc8706e4bc4169"
+    "versionCode":  19,
+    "versionName":  "0.6.0",
+    "changelog":  "Removed the Recipes tab and card (Groceries fills the column). New full-screen \u0027Tap anywhere to stop\u0027 card when a timer or alarm rings.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.0.apk",
+    "sha256":  "0db84f639b17b6218f5263728e10ba709b4faf62fd1949d46f6e72e904e3b36d"
 }
