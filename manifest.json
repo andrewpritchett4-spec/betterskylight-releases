@@ -1,7 +1,7 @@
 {
-    "versionCode":  16,
-    "versionName":  "0.5.8",
-    "changelog":  "Photo frame keeps at most the newest 25 Google Drive pictures so the tablet\u0027s storage stays free.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.8.apk",
-    "sha256":  "73f1b664317b2196d495b901c82cb2889fedffefb44856e1fa6af97c2aa47ff2"
+    "versionCode":  17,
+    "versionName":  "0.5.9",
+    "changelog":  "Photo frame now starts after idle from any screen, not only Home.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.9.apk",
+    "sha256":  "ef63c5707d6dc1c59241fda4ad935935d8d2e13695bbbce82b4b68be3de7c1ff"
 }
