@@ -1,7 +1,7 @@
 {
-    "versionCode":  15,
-    "versionName":  "0.5.7",
-    "changelog":  "Google Drive photos: picks up every picture in the folder and sub-folders, converts iPhone HEIC photos, and shows what Drive found. Keep list cache and wake fixes.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.7.apk",
-    "sha256":  "456ea3bb27949556e6054e99f93ed812feae7c0467b92790bbaaf0225fee93af"
+    "versionCode":  16,
+    "versionName":  "0.5.8",
+    "changelog":  "Photo frame keeps at most the newest 25 Google Drive pictures so the tablet\u0027s storage stays free.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.5.8.apk",
+    "sha256":  "73f1b664317b2196d495b901c82cb2889fedffefb44856e1fa6af97c2aa47ff2"
 }
