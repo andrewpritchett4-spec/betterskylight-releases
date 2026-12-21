@@ -1,7 +1,7 @@
 {
-    "versionCode":  23,
-    "versionName":  "0.6.4",
-    "changelog":  "Screen safety net: wakes the screen 90 s after a daytime screen-off; keep-awake and morning wake work on battery above 30%.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.4.apk",
-    "sha256":  "ce1317226cec4106b6b63067eddbeaf1e834b3b0e71b7b2fc276f28d4b94429c"
+    "versionCode":  24,
+    "versionName":  "0.6.5",
+    "changelog":  "Update backup check by day, Later card returns after 4 hours, safe screen can install updates, stronger wake, Drive re-consent and confirmations.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.5.apk",
+    "sha256":  "03d784b11da90ed3eead29526296541e8a07a96b672f0a249ca3634b5ee7f9fc"
 }
