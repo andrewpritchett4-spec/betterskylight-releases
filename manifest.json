@@ -1,7 +1,7 @@
 {
-    "versionCode":  24,
-    "versionName":  "0.6.5",
-    "changelog":  "Update backup check by day, Later card returns after 4 hours, safe screen can install updates, stronger wake, Drive re-consent and confirmations.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.5.apk",
-    "sha256":  "03d784b11da90ed3eead29526296541e8a07a96b672f0a249ca3634b5ee7f9fc"
+    "versionCode":  25,
+    "versionName":  "0.6.6",
+    "changelog":  "Black-screen fix: a watchdog alarm wakes the screen and brings Family Hub forward by day even if the app was killed; the 7 AM wake starts Family Hub directly.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.6.apk",
+    "sha256":  "805d3b283aa0eab773ac46e3822ec1ca955f8d31b478fc8582b4f24761f5bbe6"
 }
