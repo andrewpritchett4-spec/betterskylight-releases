@@ -1,7 +1,7 @@
 {
-    "versionCode":  25,
-    "versionName":  "0.6.6",
-    "changelog":  "Black-screen fix: a watchdog alarm wakes the screen and brings Family Hub forward by day even if the app was killed; the 7 AM wake starts Family Hub directly.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.6.apk",
-    "sha256":  "805d3b283aa0eab773ac46e3822ec1ca955f8d31b478fc8582b4f24761f5bbe6"
+    "versionCode":  26,
+    "versionName":  "0.6.7",
+    "changelog":  "Remote health alerts through ntfy (status every ~6 hours and problem alerts), Drive status hides the account email, Drive photos newest-first across folders.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.7.apk",
+    "sha256":  "b83bb670378f777448f5c5c636c5bb02dae4686202fdb146b318ee0f90b32e8c"
 }
