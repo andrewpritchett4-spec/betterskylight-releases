@@ -1,7 +1,7 @@
 {
-    "versionCode":  26,
-    "versionName":  "0.6.7",
-    "changelog":  "Remote health alerts through ntfy (status every ~6 hours and problem alerts), Drive status hides the account email, Drive photos newest-first across folders.",
-    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.7.apk",
-    "sha256":  "b83bb670378f777448f5c5c636c5bb02dae4686202fdb146b318ee0f90b32e8c"
+    "versionCode":  27,
+    "versionName":  "0.6.8",
+    "changelog":  "Update-path test release. No behaviour changes.",
+    "apkUrl":  "https://raw.githubusercontent.com/andrewpritchett4-spec/betterskylight-releases/main/family-hub-0.6.8.apk",
+    "sha256":  "11f392b4784166ddf495a207de38103e3275a72ff6c312042fed93cab5b00bc3"
 }
